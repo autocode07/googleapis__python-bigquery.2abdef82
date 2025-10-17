@@ -1,0 +1,39 @@
+{
+  "updateTime": "2020-02-04T11:46:46.343511Z",
+  "sources": [
+    {
+      "generator": {
+        "name": "artman",
+        "version": "0.44.4",
+        "dockerImage": "googleapis/artman@sha256:19e945954fc960a4bdfee6cb34695898ab21a8cf0bac063ee39b91f00a1faec8"
+      }
+    },
+    {
+      "git": {
+        "name": "googleapis",
+        "remote": "https://github.com/googleapis/googleapis.git",
+        "sha": "69d9945330a5721cd679f17331a78850e2618226",
+        "internalRef": "293080182"
+      }
+    },
+    {
+      "template": {
+        "name": "python_split_library",
+        "origin": "synthtool.gcp",
+        "version": "2019.10.17"
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "client": {
+        "source": "googleapis",
+        "apiName": "bigquery",
+        "apiVersion": "v2",
+        "language": "python",
+        "generator": "gapic",
+        "config": "google/cloud/bigquery/artman_bigquery_v2.yaml"
+      }
+    }
+  ]
+}
